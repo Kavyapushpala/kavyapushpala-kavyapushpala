@@ -76,9 +76,7 @@
     <img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 
-  <a href="YOUR_RESUME_LINK">
-    <img src="https://img.shields.io/badge/Resume-Download-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
-  </a>
+
 
 </p>
 
